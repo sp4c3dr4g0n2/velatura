@@ -1,5 +1,9 @@
 # Lunaria
 
+> **Lunaria is becoming Moon AI Assistant**, the core of the [Supernova ecosystem](https://github.com/sp4c3dr4g0n2/supernova). The
+> [design](docs/superpowers/specs/2027-01-02-moon-design.md) (in Italian) is ready, the work has not started. Everything below describes
+> Lunaria as it is today. The business features will be removed, and Moon's new versions will be for Linux only.
+
 A personal secretary and business manager for your desktop. You talk to one assistant; it plans, uses tools, works in the
 background, and asks you before anything that reaches other people, cannot be undone or costs money.
 
